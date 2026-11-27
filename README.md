@@ -1,5 +1,7 @@
 # firefox-scripts
 
+> **Consolidated into [script-monkey](https://github.com/sguzman/script-monkey).** All seven userscripts, their per-project tests and documentation now live in the browser-neutral collection. This repository is retained as historical reference; new development belongs in script-monkey. Existing files and history remain intact. Standalone extensions remain independent.
+
 Small, Firefox-first userscripts with independent code, tests, and permissions. This is **not** an extension repository.
 
 ## Userscripts
